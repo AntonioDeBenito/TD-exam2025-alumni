@@ -6,25 +6,25 @@ spec:
   replicas: 2
   selector:
     matchLabels:
-      app: exam2025
+      app: my-dp
   template:
     metadata:
       labels:
-        app: exam2025
+        app: my-dp
     spec:
       containers:
       - name: exam2025
-        image: gcr.io/icai2025/exam2025:latest
+        image: gcr.io/imat-td-2026-202313676/exam2025:latest
         imagePullPolicy: 
         ports:
         - containerPort: 5001
         env:
           - name: GCP_BUCKET_NAME
-            value: "adrianlopezlanchares-bucket-examen-final"
+            value: "antonio-bucket-examen-final"
         livenessProbe:
-          periodSeconds: 2
+          periodSeconds: 30 
           httpGet:
             path: /probe
-            port: 8080
+            port: 5001
 
 

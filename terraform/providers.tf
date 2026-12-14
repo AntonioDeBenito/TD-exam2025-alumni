@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "google" {
-  credentials = file("/Users/adrian/Documents/ICAI/4o/2o Cuatri/Digitalizacion/ExamenFinal/TD-exam2025-alumni/prueba-examen-final-8b32c2e6ae3c.json")
+  credentials = file("../../gcp-sa-imat-td-2026-202313676.json")
 
   project = var.gcp-project
   region  = var.gcp-region

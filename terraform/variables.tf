@@ -1,7 +1,7 @@
 
 variable "gcp-project" {
   description = "GCP project"
-  default     = "prueba-examen-final"
+  default     = "imat-td-2026-202313676"
 }
 
 variable "gcp-network" {
@@ -22,21 +22,20 @@ variable "gcp-zone" {
 variable "gcp-cluster-name" {
   description = "Cluster name"
   type        = string
-  default     = "adrianlopezlanchares-cluster"
+  default     = "antonio-cluster"
 }
 
 variable "gcp-node-count" {
   description = "K8s Worker nodes"
-  type        = number
   default     = 2
 }
 variable "gcp-node-size" {
   description = "K8s Worker nodes"
   type        = string
-  default     = "e2-small"
+  default     = ""
 }
 variable "gcp-bucket-name" {
   description = "Bucket Name"
   type        = string
-  default     = "adrianlopezlanchares-bucket-examen-final"
+  default     = "antonio-bucket-examen-final"
 }

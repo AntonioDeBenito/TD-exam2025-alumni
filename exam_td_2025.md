@@ -11,7 +11,8 @@
 - C) La facturación se realiza a nivel de proyecto
 - D) La activación de API's en Google Cloud se realiza por cada proyecto
 
-**Solución: C, D** 
+**Solución:** 
+C, D
 
 
 ## **2. Virtual Private Clouds (VPC)**
@@ -21,7 +22,8 @@
 - C) Es posible aplicar reglas de firewall entre diferentes VPCs pero no entre VMs dentro de la misma VPC
 - D) El servicio de VPC Peering permite que dos VPCs intercambien tráfico entre ellas
 
-**Solución: D**
+**Solución:**
+D
 
 ## **3. En Google Cloud,**
 - A) Es posible utilizar Custom Images para incluir SW ya instalado y configurado
@@ -29,7 +31,8 @@
 - C) Las Instance Templates también se pueden utilizar como backup de los discos persistentes
 - D) Una Machine Image incluye los datos del "Boot Disk" pero no del resto de discos de la instancia
 
-**Solución: A, B**
+**Solución:**
+A, B
 
 
 ## **4. Dentro de las **Solución**es de ML/AI de Google Cloud,**
@@ -38,7 +41,8 @@
 - C) Vertex AI proporciona un entorno unificado que cubre el ciclo de vida ML completo (preparacin de datos, training, despliegue y monitorización)
 - D) Vertex AI cubre AI predictiva pero no AI generativa
 
-**Solución: B, C**
+**Solución:**
+B, C
 
 ## **5. En Google Cloud Vertex AI AutoML,**
 - A) AutoML soporta imágenes, texto y vídeo pero no soporta datos tabulares
@@ -46,7 +50,8 @@
 - C) AutoML automáticamente busca los mejores modelos y ajusta los hiperparámetros
 - D) AutoML utiliza transfer learning
 
-**Solución: B, C, D**
+**Solución:**
+B, C, D
 
 ## **6. Contenedores**
 - A) La imagen Docker de un contenedor contiene tanto la aplicación como el kernel del sistema operativo
@@ -54,7 +59,8 @@
 - C) Un contenedor esta formado por capas. Las capas que provienen de la imagen son de solo lectura y sobre ellas se añade una capa que permite tambien escritura.
 - D) Un Dockerfile es un fichero de texto que contiene instrucciones para indicar a Docker como construir una imagen
 
-**Solución: C, D**
+**Solución:**
+C, D
 
 ## **7. Arquitectura Kubernetes**
 - A) El kube-proxy es el elemento responsable de asignar Pods a los Nodos
@@ -62,7 +68,8 @@
 - C) Los controladores se ejecutan en los worker nodes
 - D) El componente etcd contiene la especificación de los Pods y sus estados, pero no la configuración de los servicios expresada en los objetos ConfigMaps
 
-**Solución: B**
+**Solución:**
+B
 
 ## **8. Kubernetes networking**
 - A) Kubernetes no define la solución de networking para los pods sino que la delega en plugins accesibles a traves del CNI
@@ -70,7 +77,8 @@
 - C) El recurso Service de tipo LoadBalancer me permite realizar enrutamiento en base a URL
 - D) En kubernetes la comunicación entre Pods que residen en diferentes nodos se realiza a traves de NATs ya que los Pods adquieren direcciones privadas
 
-**Solución: A**
+**Solución:**
+A
 
 ## **9. Pods**
 - A) Por defecto, todos los contenedores de un Pod comparten la misma dirección IP
@@ -78,7 +86,8 @@
 - C) Cuando un contenedor dentro de un Pod finaliza su ejecución, Kubernetes lo reinicia automáticamente
 - D) La propiedad resources.requests.cpu de un contendor dentro de un Pod indica la maxima cantidad de CPU que el contenedor puede utilizar
 
-**Solución: A**
+**Solución:**
+A
 
 ## **10. Volúmenes**
 - A) Si un Pod es re-asignado a un nodo diferente, los datos guardados en un volumen de tipo emptyDir siguen estando accesibles
@@ -86,7 +95,8 @@
 - C) En GKE, se considera una buena práctica definir el disco persistente de Google Cloud en la sección "volumes" de la especificación del Pod
 - D) Para realizar provisión automática de volúmenes en Kubernetes basta con crear dos recursos adicionales: PersistentVolume y PersistentVolumeClaim y configurarlos adecuadamente
 
-**Solución: B, C, D** 
+**Solución:** 
+B
 
 ## **11. Deployments and StatefulSets**
 - A) Si el nodo donde reside un Pod que forma parte de un Deployment falla, Kubernetes creará un nuevo Pod en un nuevo nodo y dará al nuevo Pod la misma identidad de red que tenia en el nodo que falló
@@ -94,8 +104,8 @@
 - C) Para desplegar microservicios que implementan servidores de base de datos, la aproximación recomendada es utilizar StatefulSet
 - D) El recurso Deployment es ideal para microservicios que requieren almacenamiento persistente
 
-**Solución: C** 
-
+**Solución:** 
+C
 
 ## **12. ¿Qué comandos de Terraform usarías para inicializar un proyecto y validar la sintaxis de los ficheros?**
 - A) `terraform init` 
@@ -104,7 +114,8 @@
 - D) `terraform apply --dry-run`  
 
 
-**Solución A, C**: 
+**Solución**: 
+A, C
 
 ## **13. ¿Cuál de los siguientes comandos añade un origen remoto en Git?**
 - A) `git fetch origin`  
@@ -113,7 +124,8 @@
 - D) `git track origin`  
 
 
-**Solución C**: 
+**Solución**: 
+C
 
 ## **14. ¿Qué hace exactamente este fragmento de código en GitHub Actions?**
 ```yaml
@@ -130,7 +142,8 @@
 - D) Lanza un servicio en Cloud Run en la región indicada
 
 
-**Solución B, D**: 
+**Solución**: 
+B, D
 
 
 ## **15. ¿Qué comandos de GitHub Actions podrías usar para acceder a los secretos definidos en el repositorio?**
@@ -140,7 +153,8 @@
 - D) `Ninguno de los anteriores`
 
 
-**Solución B**: 
+**Solución**: 
+B
 
 ## **16. ¿Qué comando se ejecutó en la práctica hecha en clase sobre FaaS para desplegar manualmente una función en Google Cloud Functions que se ejecutaba al acceder a una url http?**
 - A) `gcloud functions deploy http_hello_world --trigger-event=upload`  
@@ -149,7 +163,8 @@
 - D) `gcloud run deploy --trigger-http http_hello_world`  
 
 
-**Solución C**: 
+**Solución**: 
+C
 
 ## **17. ¿Qué hace este bloque en un workflow de GitHub Actions?**
 ```yaml
@@ -164,7 +179,8 @@ on:
 - D) Ejecuta el workflow al hacer merge en `main`  
 
 
-**Solución C**:
+**Solución**:
+C, D
 
 ## **18. En la práctica con Cloud Run, ¿qué parámetros eran imprescindibles al usar `gcloud run deploy`?**
 - A) `--project`  
@@ -173,8 +189,8 @@ on:
 - D) `--function-name`  
 
 
-**Solución B, C**:
-
+**Solución**:
+B
 
 ## **19. ¿Qué comandos de Terraform  de los listados a continuación se usaron durante la práctica para crear y destruir el clúster GKE?**
 - A) `terraform apply`
@@ -183,8 +199,8 @@ on:
 - D) `terraform clean`  
 
 
-**Solución A, C**:
-
+**Solución**:
+A, C
 
 
 ## **20. ¿Qué comandos de Git ayudan a limpiar el directorio de trabajo local sin perder commits?**
@@ -193,5 +209,5 @@ on:
 - C) `git reset --hard`
 - D) `git stash pop`  
 
-**Solución C**:
-
+**Solución**:
+A, C
